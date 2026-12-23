@@ -7,37 +7,66 @@ author_profile: true
 
 Junteng Liu is a first-year PhD candidate in the Department of Computer Science and Engineering at the Hong Kong University of Science and Technology (HKUST), where he works with the HKUST NLP Group under the supervision of Professor Junxian He. He graduated from Shanghai Jiao Tong University (SJTU) in June 2024 with a B.Eng. degree.
 
+## Academic Background
+
+- **Ph.D. in Computer Science** (2024-Present) - Hong Kong University of Science and Technology
+- **B.Eng.** (2020-2024) - Shanghai Jiao Tong University
+
+## Research Experience
+
+- **Research Intern** - MINIMAX (February 2025 - Present)
+- **Research Intern** - Tencent WXG (June 2024 - September 2024), Advisor: Zifei Shan
+- **Research Intern** - Shanghai AI Lab (June 2023 - December 2023), Advisor: Prof. Yu Cheng
+
+## Research Interests
+
 His research focuses on natural language processing and machine learning, with particular interests in:
 - LLM Reasoning and Reinforcement Learning
 - Hallucination in Vision-Language Models (VLM)
 - LLM Truthfulness and Interpretability
 
-He has received the Zhiyuan Honor Scholarship at Shanghai Jiao Tong University.
+## Awards
+
+- Zhiyuan Honor Scholarship at Shanghai Jiao Tong University
 
 ## Publications
 
 ### First-author papers
-- **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025, Arxiv)
-  - Authors: Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He
-  - Has GitHub code repository
 
-- **On the Perception Bottleneck of VLMs for Chart Understanding** (2025, Arxiv)
-  - Authors: Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He
-  - Has GitHub code repository: Vision4Chart
+#### SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond
+- **Year:** 2025
+- **Venue:** Arxiv
+- **Authors:** Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He
+- **Code:** Has GitHub code repository
 
-- **On the Universal Truthfulness Hyperplane Inside LLMs** (EMNLP 2024)
-  - Authors: Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He
-  - Has GitHub code repository: Universal_Truthfulness_Hyperplane
+#### On the Perception Bottleneck of VLMs for Chart Understanding
+- **Year:** 2025
+- **Venue:** Arxiv
+- **Authors:** Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He
+- **Code:** Has GitHub code repository: Vision4Chart
+
+#### On the Universal Truthfulness Hyperplane Inside LLMs
+- **Year:** 2024
+- **Venue:** EMNLP 2024
+- **Authors:** Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He
+- **Code:** Has GitHub code repository: Universal_Truthfulness_Hyperplane
 
 ### Co-authored papers
-- **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (ICML 2024)
-  - Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He
 
-- **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (NeurIPS 2023)
-  - Authors: Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He
+#### In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation
+- **Year:** 2024
+- **Venue:** ICML 2024
+- **Authors:** Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He
 
-- **Composing Parameter-Efficient Modules with Arithmetic Operations** (NeurIPS 2023)
-  - Authors: Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He
+#### C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models
+- **Year:** 2023
+- **Venue:** NeurIPS 2023
+- **Authors:** Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He
+
+#### Composing Parameter-Efficient Modules with Arithmetic Operations
+- **Year:** 2023
+- **Venue:** NeurIPS 2023
+- **Authors:** Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He
 
 ## Contact Information
 
